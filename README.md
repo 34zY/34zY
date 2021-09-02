@@ -15,7 +15,7 @@ OS-Servers :
 **RASPBIAN / BLACK ARCH / KALI LINUX / Apache 
 
 ![external-content duckdsuckgo com(1)](https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png)
-![external-content duckduckgossss com(1)](https://user-images.githubusercontent.com/55347142/131891908-aa3de06f-fdd2-43ac-a7b9-7819854e5772.jpg)
+![raspberry-pi-icon-png-0_1_-removebg-preview](https://user-images.githubusercontent.com/55347142/131892698-e3b5661e-a532-462f-a86c-0cd6a4ab7b63.png)
 
 
 About me : 
