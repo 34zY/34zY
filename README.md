@@ -1,4 +1,4 @@
-![external-content duckdussssckgo com](https://user-images.githubusercontent.com/55347142/131895765-5b8e5673-8fe1-450b-b714-04c90539d765.png)
+
 
 Hello, im 34ZY.
 
