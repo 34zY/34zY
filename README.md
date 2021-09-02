@@ -43,6 +43,6 @@ Self-education & Student in IT Security Pentesting Engineer.
   
 > Internet anonymity, hardware montage, telecommunication, TOR Hosting.
   
-> Social Engeneering
+> Social Engineering
 
 **NOTE! I'm not a developper.
