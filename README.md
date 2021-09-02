@@ -15,7 +15,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 ### ========================= My skills  ========================
 
->  Cybersecurity pentesting  - Advanced  **WEB / WIFI / SERVERS / RADIOFREQUENCIES** 
+>  Cybersecurity pentesting  - Advanced  > **WEB / WIFI / SERVERS / RADIOFREQUENCIES** < 
   
 >  Cybersecurity forensic - Beginner
 
