@@ -11,7 +11,7 @@ CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2
 About me : 
 
 Searching to learn everyday about new knowledges.
-Self-education & student to become cybersecurity pentesting engineer.
+Self-education & Student in IT Security Pentesting Engineer.
 
 ### ========================= My skills  ========================
 
