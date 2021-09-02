@@ -77,8 +77,6 @@ Self-education & Student in IT Security Pentesting Engineer.
 ### ========================= Others  =========================
 
 > HTML5/CSS3 Andvanced
-  
-![extssssernal-content duckduckgo com](https://user-images.githubusercontent.com/55347142/131895991-b35a1382-3576-401f-999a-13acd3d61803.jpg)
 
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
   
