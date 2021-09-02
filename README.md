@@ -9,6 +9,15 @@ CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2
 
 *RED TEAM*
 
+OS-Servers :
+
+**WINDOWS 7 / 10 / Server 2019 
+**RASPBIAN / BLACK ARCH / KALI LINUX / Apache 
+
+![external-content duckdsuckgo com(1)](https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png)
+![external-content duckduckgossss com(1)](https://user-images.githubusercontent.com/55347142/131891908-aa3de06f-fdd2-43ac-a7b9-7819854e5772.jpg)
+
+
 About me : 
 
 Searching to learn everyday about new knowledges.
@@ -18,12 +27,18 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 >  Cybersecurity pentesting  - Advanced  > **WEB / WIFI / SERVERS / COMPUTERS / RADIOFREQUENCIES / PHONES** < 
 
+![sssssd](https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png)
+![extsm](https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg)
+![sss](https://user-images.githubusercontent.com/55347142/131892136-7dc4a764-6cf4-46aa-9f78-54a68510ca3b.jpg)
+![external-content duckducksgo com](https://user-images.githubusercontent.com/55347142/131892002-70d74aab-42ff-4cc7-bc1c-1ced51606528.png)
+![external-content duckduckgo com(1)](https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png)
+![external-content duckduckzzzzzgo com](https://user-images.githubusercontent.com/55347142/131892011-1948ddda-0c54-4e03-bfd8-eae6299890c2.jpg)
+![externassm](https://user-images.githubusercontent.com/55347142/131892024-51258b22-6023-445d-8887-8e1a4e2bcef7.png)
 ![3d483b72-ecbb-40fa-86b6-d73785069b16](https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png)
 
-  
 >  Cybersecurity forensic - Beginner
 
-> Networking - Advanced
+>  Networking - Advanced
   
 >  Web Coding - Advanced
   
@@ -37,6 +52,8 @@ Self-education & Student in IT Security Pentesting Engineer.
   
 > C/C++ Advanced
   
+![external-consso com(1)](https://user-images.githubusercontent.com/55347142/131891191-c76b766f-b568-4841-b59a-e15936e7c497.jpg)
+
 > C# Beginner
   
 > PHP Beginner
