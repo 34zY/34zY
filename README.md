@@ -1,3 +1,4 @@
+![external-content duckdussssckgo com](https://user-images.githubusercontent.com/55347142/131895765-5b8e5673-8fe1-450b-b714-04c90539d765.png)
 
 Hello, im 34ZY.
 
@@ -54,20 +55,31 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 > Python Expert
   
+![externzzzzm](https://user-images.githubusercontent.com/55347142/131895854-ee35b688-676d-430e-8dd0-d3313dd6703d.png)
+
 > C/C++ Advanced
   
 ![external-consso com(1)](https://user-images.githubusercontent.com/55347142/131891191-c76b766f-b568-4841-b59a-e15936e7c497.jpg)
+![external-content duckdussssckgo com](https://user-images.githubusercontent.com/55347142/131895776-03662831-204e-40fa-b0af-7c62e10e32e4.png)
 
 > C# Beginner
   
+![exterzzzzgo com](https://user-images.githubusercontent.com/55347142/131895789-f791e317-08f5-4320-90a3-85e62ca70931.png)
+
 > PHP Beginner
   
+![external-contentzzo com](https://user-images.githubusercontent.com/55347142/131895825-99c09565-43ed-4269-9b05-76e12ad60a7d.png)
+
 > Javascript Beginner
+
+![externzzzzz com](https://user-images.githubusercontent.com/55347142/131895800-0c54889f-5f20-405b-a959-95af009c021b.png)
 
 ### ========================= Others  =========================
 
 > HTML5/CSS3 Andvanced
   
+![extssssernal-content duckduckgo com](https://user-images.githubusercontent.com/55347142/131895991-b35a1382-3576-401f-999a-13acd3d61803.jpg)
+
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
   
 > Social Engineering
