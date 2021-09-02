@@ -18,6 +18,8 @@ Self-education & Student in IT Security Pentesting Engineer.
 >  Cybersecurity pentesting  - Advanced  **WEB / WIFI / SERVERS / RADIOFREQUENCIES** 
   
 >  Cybersecurity forensic - Beginner
+
+> Networking - Advanced
   
 >  Web Coding - Advanced
   
@@ -41,7 +43,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 > HTML5/CSS3 Andvanced
   
-> Internet anonymity, hardware montage, telecommunication, TOR Hosting.
+> Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
   
 > Social Engineering
 
