@@ -33,7 +33,8 @@ Self-education & Student in IT Security Pentesting Engineer.
 ![extsm](https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg)
 ![sss](https://user-images.githubusercontent.com/55347142/131892136-7dc4a764-6cf4-46aa-9f78-54a68510ca3b.jpg)
 
-![external-contentzz duckducksgo com](https://user-images.githubusercontent.com/55347142/131894674-115a506e-d176-4efe-baac-c6d6cc40c775.png)
+![498b3026-652b-4d15-a700-b2d63b147cf1](https://user-images.githubusercontent.com/55347142/131894867-d78f59cd-3d22-4b8b-8c03-951b5c591805.png)
+
 
 
 ![external-content duckduckgo com(1)](https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png)
