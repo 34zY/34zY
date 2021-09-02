@@ -18,7 +18,7 @@ Self-education & student in cybersecurity pentesting <Engineer>.
 >  Software/Script Coding - Normal
 >  Eletronic/Hardware Coding - Normal
 
-### ========================= Coding languages =========================
+### ============== Coding languages ==============
 
 > Python Expert
 > C/C++ Advanced
