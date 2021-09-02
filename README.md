@@ -18,7 +18,7 @@ Self-education & student in cybersecurity pentesting <Engineer>.
 >  Software/Script Coding - Normal
 >  Eletronic/Hardware Coding - Normal
 
-### ============== Coding languages ==============
+### ====================== Coding languages =====================
 
 > Python Expert
 > C/C++ Advanced
@@ -26,7 +26,7 @@ Self-education & student in cybersecurity pentesting <Engineer>.
 > PHP Beginner
 > Javascript Beginner
 
-### ========================= Others =========================
+### ========================= Others ============================
 
 > HTML5/CSS3 Normal
 > Internet anonymity, hardware montage, telecommunication, TOR Hosting.
