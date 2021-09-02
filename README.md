@@ -10,7 +10,7 @@ About me :
 Searching to learn everyday about new knowledges.
 Self-education & student in cybersecurity pentesting <Engineer>.
 
-### ========================= My skills =========================
+### ========================= My skills ========================
 
 >  Cybersecurity pentesting  - Advanced  **WEB / WIFI / SERVERS / RADIOFREQUENCIES** 
 >  Cybersecurity forensic - Beginner
@@ -26,7 +26,7 @@ Self-education & student in cybersecurity pentesting <Engineer>.
 > PHP Beginner
 > Javascript Beginner
 
-### ========================= Others ============================
+### ========================= Others =========================
 
 > HTML5/CSS3 Normal
 > Internet anonymity, hardware montage, telecommunication, TOR Hosting.
