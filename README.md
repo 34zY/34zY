@@ -12,9 +12,9 @@ CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2
 
 OS-Servers :
 
-*WINDOWS 7 / 10 / Server 2019 
+*WINDOWS 7 / 10 / Server 2019* 
 
-*RASPBIAN / BLACK ARCH / KALI LINUX / Apache 
+*RASPBIAN / BLACK ARCH / KALI LINUX / Apache*
 
 ![external-content duckdsuckgo com(1)](https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png)
 ![dd193ea0-aeb3-4849-90d8-da9001d679f9_1_-removebg-preview](https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png)
