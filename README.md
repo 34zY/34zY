@@ -25,7 +25,7 @@ Self-education & Student in IT Security Pentesting Engineer.
   
 >  Software/Script Coding - Normal
   
->  Eletronic/Hardware Coding - Normal
+>  Eletronic/Hardware Coding - Normal  > **ARDUINO / RASPBERRYPI** <
 
 ### ====================== Coding languages =====================
 
