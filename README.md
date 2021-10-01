@@ -61,7 +61,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 ### ========================= Others  =========================
 
-> HTML5/CSS3 Andvanced
+> HTML5/CSS3
 
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
   
