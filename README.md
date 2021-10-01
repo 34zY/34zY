@@ -33,7 +33,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 *WEB / WIFI / SERVERS / COMPUTERS / SMARTPHONES / RADIOFREQUENCIES / TELECOMMUNICATIONS
        
-   ![sssssd](https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png)
+![sssssd](https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png)
 ![extsm](https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg)
 ![498b3026-652b-4d15-a700-b2d63b147cf1](https://user-images.githubusercontent.com/55347142/131894867-d78f59cd-3d22-4b8b-8c03-951b5c591805.png)
 ![external-content duckduckgo com(1)](https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png)
