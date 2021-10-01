@@ -53,10 +53,10 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 ### ====================== Coding languages =====================
 
-  
-![externzzzzm](https://user-images.githubusercontent.com/55347142/131895854-ee35b688-676d-430e-8dd0-d3313dd6703d.png)
+
 ![external-consso com(1)](https://user-images.githubusercontent.com/55347142/131891191-c76b766f-b568-4841-b59a-e15936e7c497.jpg)
 ![external-content duckdussssckgo com](https://user-images.githubusercontent.com/55347142/131895776-03662831-204e-40fa-b0af-7c62e10e32e4.png)
+![externzzzzm](https://user-images.githubusercontent.com/55347142/131895854-ee35b688-676d-430e-8dd0-d3313dd6703d.png)
 ![external-contentzzo com](https://user-images.githubusercontent.com/55347142/131895825-99c09565-43ed-4269-9b05-76e12ad60a7d.png)
 ![externzzzzz com](https://user-images.githubusercontent.com/55347142/131895800-0c54889f-5f20-405b-a959-95af009c021b.png)
 
