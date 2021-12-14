@@ -48,7 +48,7 @@ Self-education & Student in IT Security Pentesting Engineer.
   
 >  Software/Script Coding
   
->  Eletronic/Hardware Coding -  > **ARDUINO / RASPBERRYPI** <
+>  Eletronic/Hardware Coding -  **ARDUINO / RASPBERRYPI** 
 
 ### ====================== Coding languages =====================
 
