@@ -54,11 +54,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 ### ====================== Coding languages =====================
 
-![external-content duckdussssckgo com](https://user-images.githubusercontent.com/55347142/131895776-03662831-204e-40fa-b0af-7c62e10e32e4.png)
-![external-consso com(1)](https://user-images.githubusercontent.com/55347142/131891191-c76b766f-b568-4841-b59a-e15936e7c497.jpg)
-![externzzzzm](https://user-images.githubusercontent.com/55347142/131895854-ee35b688-676d-430e-8dd0-d3313dd6703d.png)
-![external-contentzzo com](https://user-images.githubusercontent.com/55347142/131895825-99c09565-43ed-4269-9b05-76e12ad60a7d.png)
-![externzzzzz com](https://user-images.githubusercontent.com/55347142/131895800-0c54889f-5f20-405b-a959-95af009c021b.png)
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
 ### ========================= Others  =========================
 
