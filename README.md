@@ -49,6 +49,8 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 
 <h2 align="left">Others : </h2>
 
+<img src="https://download.logo.wine/logo/Tor_(anonymity_network)/Tor_(anonymity_network)-Logo.wine.png" alt="tor" width="50" height="50"/>
+
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
 
 > Networking
