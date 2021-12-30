@@ -24,7 +24,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 > Pentesting  - Advanced
 
-*WEB / WIFI / SERVERS / COMPUTERS / SMARTPHONES / RADIOFREQUENCIES / TELECOMMUNICATIONS
+*WEB / WIRELESS / NETWORKS / COMPUTERS / SMARTPHONES / RADIOFREQUENCIES / TELECOMMUNICATIONS
 
 <p align="left">
 <img src="https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png" alt="wireshark" width="50" height="50"/>
