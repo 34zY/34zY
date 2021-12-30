@@ -31,8 +31,8 @@ Self-education & Student in IT Security Pentesting Engineer.
 <img src="https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg" alt="aircrack" width="50" height="50"/>
 <img src="https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png" alt="burpsuite" width="50" height="50"/>
 <img src="https://user-images.githubusercontent.com/55347142/131894867-d78f59cd-3d22-4b8b-8c03-951b5c591805.png" alt="sqlmap" width="50" height="50"/>
-<img src="https://user-images.githubusercontent.com/55347142/131895436-a898c61e-fb5e-45f9-b0f5-dbaac7226431.png" alt="metasploit" width="50" height="50"/>
-<img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="wireshark" width="50" height="50"/>
+<img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fimg.wonderhowto.com%2Fimg%2F63%2F73%2F63459388319968%2F0%2Fgpu-accelerate-cracking-passwords-with-hashcat.1280x600.jpg&f=1&nofb=1" alt="cat" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="metasploit" width="50" height="50"/>
  </p>
  
 ### ====================== Coding languages =====================
