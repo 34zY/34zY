@@ -32,15 +32,6 @@ Self-education & Student in IT Security Pentesting Engineer.
 <img src="https://user-images.githubusercontent.com/55347142/131895436-a898c61e-fb5e-45f9-b0f5-dbaac7226431.png" alt="metasploit" width="40" height="40"/>
 <img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="wireshark" width="40" height="40"/>
  </p>
- 
->  Networking
-  
->  Web Coding
-  
->  Software/Script Coding
-  
->  Eletronic/Hardware Coding -  **ARDUINO / RASPBERRYPI** 
-
 ### ====================== Coding languages =====================
 
 <p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
@@ -48,5 +39,5 @@ Self-education & Student in IT Security Pentesting Engineer.
 ### ========================= Others  =========================
 
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
-  
+> Networking
 > Social Engineering
