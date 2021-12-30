@@ -12,7 +12,7 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="60" height="60"/> </a>
  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/SparkyLinux-logo-200px.png/110px-SparkyLinux-logo-200px.png" alt="linux" width="60" height="60"/>
 <img src="https://www.unixmen.com/wp-content/uploads/2015/11/Kali_Linux_Logo.png" alt="x" width="70" height="65"/>
- <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="55" height="55"/>
+ <img src="https://www.raspberrypi.org/app/uploads/2012/03/Raspi_Colour_R.png" alt="x" width="55" height="55"/>
 </p>
 
 
