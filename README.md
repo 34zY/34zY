@@ -12,7 +12,7 @@ CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2
  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="60" height="60"/> </a>
  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/SparkyLinux-logo-200px.png/110px-SparkyLinux-logo-200px.png" alt="linux" width="60" height="60"/>
 <img src="https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png" alt="x" width="70" height="65"/>
- <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="70" height="70"/>
+ <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="50" height="50"/>
 </p>
 
 About me : 
