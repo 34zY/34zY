@@ -35,6 +35,8 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
  <img src= "https://3.bp.blogspot.com/-0FxKSWzyEnI/UawHAAS21eI/AAAAAAAAAr8/hxgc7tsYdXg/s1600/john-the-ripper.png" alt="johntheripper" width="50" height="50"/> </a>
  <img src= "https://0xboku.com/assets/images/cs.png" alt="cobalt-strike" width="50" height="50"/> </a>
 <img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="metasploit" width="50" height="50"/>
+<img src="https://cdn.shopify.com/s/files/1/0068/2142/products/wp-sticker-yellow-on-black_400x.jpg?v=1559600324" alt="pineapple" width="50" height="50"/>
+<img src="https://www.redeszone.net/app/uploads-redeszone.net/2012/12/alfa-network-logo.jpg" alt="alfa" width="50" height="50"/>
  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/> </a>
 <img src= "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Flogok.org%2Fwp-content%2Fuploads%2F2014%2F12%2FWindows-logo.png&f=1&nofb=1" alt="win" width="80" height="60"/> </a>
  </p>
