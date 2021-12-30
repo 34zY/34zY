@@ -26,13 +26,13 @@ Self-education & Student in IT Security Pentesting Engineer.
 
 *WEB / WIFI / SERVERS / COMPUTERS / SMARTPHONES / RADIOFREQUENCIES / TELECOMMUNICATIONS
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png" alt="wireshark" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg" alt="aircrack" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png" alt="burpsuite" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/55347142/131894867-d78f59cd-3d22-4b8b-8c03-951b5c591805.png" alt="sqlmap" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/55347142/131895436-a898c61e-fb5e-45f9-b0f5-dbaac7226431.png" alt="metasploit" width="40" height="40"/>
-<img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="wireshark" width="40" height="40"/>
+<p align="left">
+<img src="https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png" alt="wireshark" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131892123-57bb6591-3632-4c81-8900-9f630bc27045.jpg" alt="aircrack" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131891984-a2045936-7537-4dbc-987e-44a7aaec3caa.png" alt="burpsuite" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131894867-d78f59cd-3d22-4b8b-8c03-951b5c591805.png" alt="sqlmap" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131895436-a898c61e-fb5e-45f9-b0f5-dbaac7226431.png" alt="metasploit" width="50" height="50"/>
+<img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="wireshark" width="50" height="50"/>
  </p>
  
 ### ====================== Coding languages =====================
