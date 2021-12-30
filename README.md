@@ -38,6 +38,7 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/> </a>
 <img src= "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Flogok.org%2Fwp-content%2Fuploads%2F2014%2F12%2FWindows-logo.png&f=1&nofb=1" alt="win" width="80" height="60"/> </a>
  </p>
+ 
 > Personnal private scripts / Toolkit
  
 <h2 align="left">Languages : </h2>
