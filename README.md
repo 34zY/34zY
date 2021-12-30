@@ -24,7 +24,7 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 
 > Pentesting  - Advanced
 
-> WEB / WIRELESS / NETWORKS / COMPUTERS / SMARTPHONES / RADIOFREQUENCIES / TELECOMMUNICATIONS
+> Web / Wireless / Networks / Computers / Smartphones / Radiofrequencies / Telecom
 
 <p align="left">
 <img src="https://user-images.githubusercontent.com/55347142/131892250-ce5ba1bd-1630-4b80-8b5c-10c8dfcc587b.png" alt="wireshark" width="50" height="50"/>
