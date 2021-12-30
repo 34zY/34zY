@@ -42,5 +42,7 @@ Self-education & Student in IT Security Pentesting Engineer.
 ### ========================= Others  ===================
 
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
+
 > Networking
+
 > Social Engineering
