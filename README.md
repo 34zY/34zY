@@ -34,6 +34,7 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 <img src="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fimg.wonderhowto.com%2Fimg%2F63%2F73%2F63459388319968%2F0%2Fgpu-accelerate-cracking-passwords-with-hashcat.1280x600.jpg&f=1&nofb=1" alt="cat" width="90" height="50"/>
 <img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="metasploit" width="50" height="50"/>
  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/> </a>
+<img src= https://upload.wikimedia.org/wikipedia/commons/0/05/Windows_10_Logo.svg alt="win" width="50" height="50"/> </a>
  </p>
  
 <h2 align="left">Languages : </h2>
