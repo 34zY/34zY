@@ -6,7 +6,7 @@ Mail : jkfieakfd415@protonmail.com
 
 PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 
-CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2mT7G 
+> CryptoBinPassword : **vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2mT7G**
 
 <p align="left">
  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="60" height="60"/> </a>
