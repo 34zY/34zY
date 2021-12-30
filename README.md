@@ -15,12 +15,12 @@ CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2
  <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="55" height="55"/>
 </p>
 
-About me : 
 
-Searching to learn everyday about new knowledges.
-Self-education & Student in IT Security Pentesting Engineer.
+> Security researcher / Pentester.
 
-<h3 align="left">Skills : </h3>
+> Self-education & Student in IT Security Engineer.
+
+<h2 align="left">Skills : </h2>
 
 > Pentesting  - Advanced
 
@@ -35,11 +35,11 @@ Self-education & Student in IT Security Pentesting Engineer.
 <img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="metasploit" width="50" height="50"/>
  </p>
  
-<h3 align="left">Languages : </h3>
+<h2 align="left">Languages : </h2>
 
 <p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="50" height="50"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="50" height="50"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> </a> </p>
 
-<h3 align="left">Others : </h3>
+<h2 align="left">Others : </h2>
 
 > Internet anonymity, hardware montage, telecommunication, WEB/TOR Hosting.
 
