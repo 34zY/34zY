@@ -35,7 +35,7 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 <img src="https://user-images.githubusercontent.com/55347142/131890269-ec882ce4-a667-4a77-80e9-b485dc87d44f.png" alt="metasploit" width="50" height="50"/>
  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/> </a>
 <img src= "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Flogok.org%2Fwp-content%2Fuploads%2F2014%2F12%2FWindows-logo.png&f=1&nofb=1" alt="win" width="80" height="60"/> </a>
-<img src= "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2F3.bp.blogspot.com%2F-0FxKSWzyEnI%2FUawHAAS21eI%2FAAAAAAAAAr8%2Fhxgc7tsYdXg%2Fs1600%2Fjohn-the-ripper.png&f=1&nofb=1 alt="win" width="50" height="50"/> </a>
+<img src= "https://3.bp.blogspot.com/-0FxKSWzyEnI/UawHAAS21eI/AAAAAAAAAr8/hxgc7tsYdXg/s1600/john-the-ripper.png" alt="johntheripper" width="50" height="50"/> </a>
  </p>
  
 <h2 align="left">Languages : </h2>
