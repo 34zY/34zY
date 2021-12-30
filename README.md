@@ -20,7 +20,7 @@ About me :
 Searching to learn everyday about new knowledges.
 Self-education & Student in IT Security Pentesting Engineer.
 
-### ========================= My skills  ========================
+### ========================= skills  ========================
 
 > Pentesting  - Advanced
 
