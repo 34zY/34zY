@@ -9,8 +9,8 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 CryptoBinPassword : vwgCiYhb8eWvtZFxbjokcdcHEfjvk9zxWYS4xKnXiJjG4ZEvLOqrAvc2YMA2mT7G 
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png" alt="x" width="80" height="75"/>
- <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="80" height="60"/>
+<img src="https://user-images.githubusercontent.com/55347142/131891882-33c3c8b6-06c2-4f0f-b585-b2214157283d.png" alt="x" width="70" height="65"/>
+ <img src="https://user-images.githubusercontent.com/55347142/131892985-9fc290d2-38a8-4c51-9b40-bc1a54781f1f.png" alt="x" width="70" height="70"/>
 </p>
 
 About me : 
