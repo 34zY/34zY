@@ -1,4 +1,4 @@
-<script src="https://tryhackme.com/badge/185573"></script>
+<script src="https://tryhackme.com/badge/185573">ddd</script>
  
 <h1 align="left">Hello, im 34ZY.</h1>
 
