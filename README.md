@@ -1,5 +1,7 @@
 <img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe">
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)
+
+](https://github.com/anuraghazra/github-readme-stats)
 
 <h1 align="left">Hello, im 34ZY.</h1>
 
