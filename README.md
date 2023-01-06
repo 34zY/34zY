@@ -1,8 +1,6 @@
 <img align="right" height="71px" target="_blank" src="https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg"/><h3 style="font-size:1000px;">./34zY</h3>
 <h1></h1>
 
-<img src= "https://user-images.githubusercontent.com/55347142/211015928-998bda7d-8e64-4a57-9e8e-e4d308b434c3.png" alt="win" width="40" height="40"/>
-
 <!--![Start](https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg)-->
 <p><img src= "https://user-images.githubusercontent.com/55347142/211019392-0a709688-d762-4a39-9ca5-0326bccfae23.png" alt="ruby" width="25" height="20"/>
 Pentester, student in security interested in red teaming</p>
