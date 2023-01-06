@@ -2,7 +2,7 @@
 
 <p style="font-size:32px;">﷽</p>
 <div style="color:red;">This text is red but the following symbol isn't: &#xFDFD;</div>
-
+<span style="color:orange;">Word up</span>
 
 <a align="left" href="https://archlinux.org/" target="_blank" rel="noreferrer"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
   
