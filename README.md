@@ -1,6 +1,10 @@
-<img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe"><p align="left">
- <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
- <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
+<img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe">
+
+
+ <a align="left" href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
+ <img align="left" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
+
+<p align="left">
 </p>
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=34zY&show_icons=true&theme=chartreuse-dark)
