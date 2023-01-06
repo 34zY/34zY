@@ -1,4 +1,4 @@
-<img align="right" height="71px" target="_blank" src="https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg"/><b>./34zY</b><br>
+<img align="right" height="71px" target="_blank" src="https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg"/><h3>./34zY</h3><br>
 <h1></h1>
 
 <!--![Start](https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg)-->
