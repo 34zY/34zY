@@ -3,7 +3,7 @@
 
 <!--![Start](https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg)-->
 <br>
-<p><img onclick="None" src= "https://user-images.githubusercontent.com/55347142/211019392-0a709688-d762-4a39-9ca5-0326bccfae23.png" alt="ruby" width="17" height="14"/>
+<p><img onclick="None" src= "https://user-images.githubusercontent.com/55347142/211019392-0a709688-d762-4a39-9ca5-0326bccfae23.png" alt="ruby" width="18" height="15"/>
  Pentester, student in security interested in red teaming</p>
 <br>
 
