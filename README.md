@@ -2,7 +2,7 @@
 <h1></h1>
 
 <!--![Start](https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg)-->
-<p><img src= "https://user-images.githubusercontent.com/55347142/211019392-0a709688-d762-4a39-9ca5-0326bccfae23.png" alt="ruby" width="23" height="20"/>
+<p><img src= "https://user-images.githubusercontent.com/55347142/211019392-0a709688-d762-4a39-9ca5-0326bccfae23.png" alt="ruby" width="15" height="10"/>
 Pentester, student in security interested in red teaming</p>
 <br>
 
