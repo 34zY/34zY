@@ -1,7 +1,7 @@
 <h2 align="left">Hello, im 34ZY.</h2>
 
-![Start](https://user-images.githubusercontent.com/55347142/211001966-c8d344d0-2b2f-42a2-b651-f18fd706bdff.svg)
 
+![Start](https://user-images.githubusercontent.com/55347142/211002073-a99e3956-fd71-4aad-9994-772bbb659555.svg)
 
 
 <img src=""/>
