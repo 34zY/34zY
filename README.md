@@ -1,6 +1,7 @@
 <img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=34zY)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=34zY&layout=compact)
+
 
 <h1 align="left">Hello, im 34ZY.</h1>
 
