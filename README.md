@@ -3,7 +3,7 @@
 ![Start](https://user-images.githubusercontent.com/55347142/211000634-cc3ac112-15af-477e-ae21-b8a5d666196f.svg)
 
 
-<img src="https://user-images.githubusercontent.com/55347142/211000634-cc3ac112-15af-477e-ae21-b8a5d666196f.svg" alt=""/>
+<img src=""/>
 
 <a align="left" href="https://archlinux.org/" target="_blank" rel="noreferrer"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
   
