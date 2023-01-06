@@ -4,7 +4,7 @@
 ![Start](https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg)
 
 
-<img height="100px" src="https://user-images.githubusercontent.com/55347142/211002073-a99e3956-fd71-4aad-9994-772bbb659555.svg"/>
+<img height="100px" src="https://user-images.githubusercontent.com/55347142/211002477-ecc6fd73-4737-48fe-9318-c060da94899e.svg"/>
 
 <a align="left" href="https://archlinux.org/" target="_blank" rel="noreferrer"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
   
