@@ -1,5 +1,5 @@
-<script src="https://tryhackme.com/badge/185573">ddd</script>
- 
+<img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe">
+
 <h1 align="left">Hello, im 34ZY.</h1>
 
 Mail : jkfieakfd415@protonmail.com
