@@ -2,8 +2,6 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=34zY)
 
-](https://github.com/anuraghazra/github-readme-stats)
-
 <h1 align="left">Hello, im 34ZY.</h1>
 
 Mail : jkfieakfd415@protonmail.com
