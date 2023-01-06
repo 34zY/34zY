@@ -12,7 +12,8 @@
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=34zY&show_icons=true&theme=chartreuse-dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=34zY&layout=compact&theme=chartreuse-dark)
 
-________________
+<h2></h2>
+ 
 <img src="https://tryhackme-badges.s3.amazonaws.com/34zY.png" alt="TryHackMe">
 
 
