@@ -1,6 +1,6 @@
 <h2 align="left">Hello, im 34ZY.</h2>
 
-![start](https://raw.githubusercontent.com/34zY/34zY/master/assets/Start.svg)
+https://raw.githubusercontent.com/34zY/34zY/master/assets/Start.svg
 
 <img src="https://raw.githubusercontent.com/34zY/34zY/master/assets/Start.svg?token=GHSAT0AAAAAAB4AMGIK6ACPEEDNOBCBTTQ6Y5X77JA" alt=""/>
 
