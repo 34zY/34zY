@@ -15,7 +15,6 @@ PGP PUBLIC KEY : https://cryptobin.co/32y4f4i3
 
 <p align="left">
  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
- <img src="https://www.raspberrypi.org/app/uploads/2012/03/Raspi_Colour_R.png" alt="x" width="34" height="55"/>
  <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.raspberryitaly.com%2Fwp-content%2Fuploads%2F2015%2F04%2FArch-linux-logo.png&f=1&nofb=1" alt="x" width="40" height="40"/>
 </p>
 
