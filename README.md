@@ -139,11 +139,6 @@
 
    </details>
 
-   <h2>Methodology</h2>
-
-   `Recon & surface` → `Prove with PoC` → `Business impact` → `Report` → `Detection handoff (SIEM rules / purple-team
- debrief)`
-
    <h2>Let's talk</h2>
 
    <p>
