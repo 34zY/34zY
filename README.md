@@ -57,7 +57,7 @@
    <tr><th align="left" bgcolor="#ffe1e5">Vulnerability</th><th align="left" bgcolor="#ffe1e5">Target</th><th
  align="center" bgcolor="#ffe1e5">CVSS</th><th bgcolor="#ffe1e5"></th></tr>
    <tr><td bgcolor="#fff2f4"><strong>ARM Cortex-A53 U-Boot HAB Bypass → RCE</strong></td><td
- bgcolor="#fff2f4">IOTG-IMX8 (AGREGIO EDF)</td><td align="center" bgcolor="#ffe1e5"><strong>8.4</strong></td><td
+ bgcolor="#fff2f4">Non disclosed</td><td align="center" bgcolor="#ffe1e5"><strong>8.4</strong></td><td
  bgcolor="#fff2f4"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/arm-cortex-a53-uboot-rce">→
  View</a></td></tr>
    <tr><td bgcolor="#fff2f4"><strong>GRR XST + Reflected XSS → Open Redirect</strong></td><td bgcolor="#fff2f4">GRR
