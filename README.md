@@ -80,7 +80,7 @@
  bgcolor="#fffbef">Generic XML/JSON parsers</td><td align="center" bgcolor="#fff3cd"><strong>6.5</strong></td><td
  bgcolor="#fffbef"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/xml-entity-expansion-dos">→
  View</a></td></tr>
-   <tr><td bgcolor="#fffbef"><strong>KOELIS Kiosk Utilman Backdoor + UWF Persistence</strong></td><td
+   <tr><td bgcolor="#fffbef"><strong>Kiosk Utilman Backdoor + UWF Persistence</strong></td><td
  bgcolor="#fffbef">Windows Embedded/IoT</td><td align="center" bgcolor="#fff3cd"><strong>Post-admin</strong></td><td
  bgcolor="#fffbef"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/koelis-kiosk-utilman-backdoor">→
  View</a></td></tr>
