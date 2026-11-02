@@ -7,19 +7,16 @@
 
  ```
 
-   **Hamza Terir (34zY)** — Security Expert / Penetration Tester & Offensive Security Researcher · Paris, FR
+   **Hamza Terir (34zY)** - Offensive Security Expert / Penetration Tester & Offensive Security Researcher · Paris, FR
 
    - 🔖 Certified **OSCP · CRTP**, ANSSI CSPN-qualified evaluator
    - 🎯 **79 findings / 14 critical in 2026** across **35+ organizations** (SMBs to large groups)
-   - 💥 I break systems most testers never touch — web, Active Directory, IoT/OT, medical firmware, LLMs — and prove it
- with working PoCs
+   - 💥 I break systems most testers never touch — web, Active Directory, IoT/OT, medical firmware, LLMs — and prove it with working PoCs
    - 🧪 Public exploit dev: CVE-2025-52970 (FortiWeb), CVE-2021-40444 (MSHTML), CVE-2026-86950 (Apple CoreGraphics)
-   - 🤖 Offensive AI security researcher — local LLM lab, agent security, [Kairos decision
- model](https://huggingface.co/34zY/Kairos)
-   - 🌐 Portfolio & write-ups: [34zy.red](https://34zy.red) · 📩 Available for CDI / freelance — immediate
+   - 🤖 Offensive AI security researcher — local LLM lab, agent security, [Kairos decision model](https://huggingface.co/34zY/Kairos)
+   - 🌐 Portfolio & write-ups: [34zy.red](https://34zy.red) 
 
-   **Attack surface:** Web & AppSec · Active Directory · IoT/OT/ICS & Embedded · Medical devices · AI & LLM · Red Team
- & EDR evasion · Reverse & firmware
+   **Attack surface:** Web & AppSec · Active Directory · IoT/OT/ICS & Embedded · Medical devices · AI & LLM · Red Team & EDR evasion · Reverse Engineering
 
    <h2>Technologies and Languages</h2>
 
