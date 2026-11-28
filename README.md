@@ -33,81 +33,6 @@
    <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"
  title="Javascript" />
 
-   ## 🔴 0-Day Vulnerabilities Discovered
-
-   ### 🔴 CRITICAL (CVSS ≥ 9.0)
-
-   <table>
-   <tr><th align="left" bgcolor="#f8d7da">Vulnerability</th><th align="left" bgcolor="#f8d7da">Target</th><th
- align="center" bgcolor="#f8d7da">CVSS</th><th bgcolor="#f8d7da"></th></tr>
-   <tr><td bgcolor="#fbe9eb"><strong>Firebase Firestore BAC + ATO Chain</strong></td><td bgcolor="#fbe9eb"> Non disclosed </td><td align="center" bgcolor="#f8d7da"><strong>10.0</strong></td><td bgcolor="#fbe9eb"><a
- href="https://github.com/34zY/0day-Exploit-code/tree/main/firebase-firestore-bac-ato">→ View</a></td></tr>
-   <tr><td bgcolor="#fbe9eb"><strong>Pytheas Directory Traversal + RFI + SSRF DoS</strong></td><td
- bgcolor="#fbe9eb">Pytheas Platform</td><td align="center" bgcolor="#f8d7da"><strong>9.8</strong></td><td
- bgcolor="#fbe9eb"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/pytheas-traversal-rfi-ssrf-dos">→
- View</a></td></tr>
-   <tr><td bgcolor="#fbe9eb"><strong>Phylum EDI Stored XSS</strong></td><td bgcolor="#fbe9eb">Phylum Platform</td><td
- align="center" bgcolor="#f8d7da"><strong>9.3</strong></td><td bgcolor="#fbe9eb"><a
- href="https://github.com/34zY/0day-Exploit-code/tree/main/phylumedi-stored-xss">→ View</a></td></tr>
-   </table>
-
-   ### 🟥 HIGH (CVSS 7.0-8.9)
-
-   <table>
-   <tr><th align="left" bgcolor="#ffe1e5">Vulnerability</th><th align="left" bgcolor="#ffe1e5">Target</th><th
- align="center" bgcolor="#ffe1e5">CVSS</th><th bgcolor="#ffe1e5"></th></tr>
-   <tr><td bgcolor="#fff2f4"><strong>ARM Cortex-A53 U-Boot HAB Bypass → RCE</strong></td><td
- bgcolor="#fff2f4">Non disclosed</td><td align="center" bgcolor="#ffe1e5"><strong>8.4</strong></td><td
- bgcolor="#fff2f4"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/arm-cortex-a53-uboot-rce">→
- View</a></td></tr>
-   <tr><td bgcolor="#fff2f4"><strong>GRR XST + Reflected XSS → Open Redirect</strong></td><td bgcolor="#fff2f4">GRR
- Platform</td><td align="center" bgcolor="#ffe1e5"><strong>8.7</strong></td><td bgcolor="#fff2f4"><a
- href="https://github.com/34zY/0day-Exploit-code/tree/main/grr-xst-csrf">→ View</a></td></tr>
-   <tr><td bgcolor="#fff2f4"><strong>SedithRH Reflected XSS → Open Redirect</strong></td><td bgcolor="#fff2f4">SedithRH
- Platform</td><td align="center" bgcolor="#ffe1e5"><strong>8.7</strong></td><td bgcolor="#fff2f4"><a
- href="https://github.com/34zY/0day-Exploit-code/tree/main/seditrh-csrf-xss-openredirect">→ View</a></td></tr>
-   <tr><td bgcolor="#fff2f4"><strong>Dorksearch Reflected XSS</strong></td><td bgcolor="#fff2f4">Dorksearch
- Platform</td><td align="center" bgcolor="#ffe1e5"><strong>8.7</strong></td><td bgcolor="#fff2f4"><a
- href="https://github.com/34zY/0day-Exploit-code/tree/main/dorksearch-reflected-xss">→ View</a></td></tr>
-   </table>
-
-   ### 🟨 MEDIUM (CVSS < 7.0)
-
-   <table>
-   <tr><th align="left" bgcolor="#fff3cd">Vulnerability</th><th align="left" bgcolor="#fff3cd">Target</th><th
- align="center" bgcolor="#fff3cd">CVSS</th><th bgcolor="#fff3cd"></th></tr>
-   <tr><td bgcolor="#fffbef"><strong>XML Entity Expansion DoS (Billion Laughs)</strong></td><td
- bgcolor="#fffbef">Generic XML/JSON parsers</td><td align="center" bgcolor="#fff3cd"><strong>6.5</strong></td><td
- bgcolor="#fffbef"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/xml-entity-expansion-dos">→
- View</a></td></tr>
-   <tr><td bgcolor="#fffbef"><strong>Kiosk Utilman Backdoor + UWF Persistence</strong></td><td
- bgcolor="#fffbef">Windows Embedded/IoT</td><td align="center" bgcolor="#fff3cd"><strong>Post-admin</strong></td><td
- bgcolor="#fffbef"><a href="https://github.com/34zY/0day-Exploit-code/tree/main/koelis-kiosk-utilman-backdoor">→
- View</a></td></tr>
-   </table>
-
-   ---
-
-   ## 📊 Summary
-
-   - **Total Findings**: 12 vulnerabilities
-   - **Categories**: 7 hardware/firmware + 5 web vulnerabilities
-   - **CVSS Range**: 6.5 (Medium) → 10.0 (Critical)
-   - **Status**: Full disclosure with detailed writeups & exploits
-
-   ---
-
-   ## 📦 Main Repository
-
-   ### [0day-Exploit-code](https://github.com/34zY/0day-Exploit-code)
-
-   Organized folder-per-vulnerability structure:
-   - **cxsecurity.md** - Structured vulnerability record (CVE/CWE/CVSS/impact)
-   - **writeup.md** - Technical deep-dive with attack chains & ASCII diagrams
-   - **exploit.py / exploit.ps1** - Working proof-of-concept code
-
-   ---
-
    <h2>Selected work</h2>
 
    | Project | What it is |
@@ -118,7 +43,7 @@
    | [ResetNightmare](https://github.com/34zY/ResetNightmare) | PoC tool for ResetNightmare (CVE-2026-27912) |
    | [openfox](https://github.com/34zY/openfox) | Local-LLM-first agentic coding assistant, everything out of the box |
    | [Nerv0usR4bbit](https://github.com/34zY/Nerv0usR4bbit) | Post-exploitation Windows enumeration tool |
-   | [GitHarvest3r](https://github.com/34zY/GitHarvest3r) | CVE/gExploit gathering tool written in Python |
+   | [GitHarvest3r](https://github.com/34zY/GitHarvest3r) | CVE/exploit gathering tool written in Python |
    | [Process-Injection-Samples](https://github.com/34zY/Process-Injection-Samples) | Personal process injection
  samples (C) |
    |
@@ -147,6 +72,6 @@
    <a href="https://huggingface.co/34zY"><img
  src="https://img.shields.io/badge/Hugging%20Face-34zY-FFCC33?style=flat-square&logo=huggingface&logoColor=black"
  title="Hugging Face"></a>
-   <img src="https://img.shields.io/badge/Location-127.0.0.1-green?style=flat-square" title="Location">
+   <img src="https://img.shields.io/badge/Location-Paris%2C%20FR-green?style=flat-square" title="Location">
    <img src="https://img.shields.io/badge/Status-Available-brightgreen?style=flat-square" title="Available">
    </p>
