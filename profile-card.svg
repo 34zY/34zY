@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="JetBrains Mono,Consolas,ui-monospace,monospace" width="985px" height="580px" font-size="16px">
+<style>
+@font-face {
+src: local('JetBrains Mono'), local('JetBrainsMono'), local('Consolas');
+font-family: 'JetBrains Mono';
+font-display: swap;
+}
+.key {fill: #C2543F;}
+.value {fill: #EDE9E0;}
+.cc {fill: #8A8378;}
+.head {fill: #EDE9E0;}
+text, tspan {white-space: pre;}
+.ascii {font-size: 11px;}
+.small {font-size: 13px;}
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.seg { opacity: 0; animation: fadein 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.s1 { animation-delay: 0.15s; } .s2 { animation-delay: 0.45s; } .s3 { animation-delay: 0.75s; }
+.s4 { animation-delay: 1.05s; } .s5 { animation-delay: 1.35s; } .s6 { animation-delay: 1.65s; }
+.s7 { animation-delay: 1.95s; } .s8 { animation-delay: 2.25s; }
+@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+.cursor { animation: blink 1.1s steps(1) infinite; animation-delay: 2.6s; opacity: 0; }
+@keyframes logoin { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+.logoin { opacity: 0; animation: logoin 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+</style>
+<defs>
+<clipPath id="card"><rect width="985" height="580" rx="12"/></clipPath>
+<radialGradient id="glowTL" cx="50%" cy="50%" r="70%">
+<stop offset="0%" stop-color="#C2543F" stop-opacity="0.14"/>
+<stop offset="70%" stop-color="#C2543F" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glowBR" cx="50%" cy="50%" r="70%">
+<stop offset="0%" stop-color="#B8863B" stop-opacity="0.07"/>
+<stop offset="70%" stop-color="#B8863B" stop-opacity="0"/>
+</radialGradient>
+<filter id="grain" x="0%" y="0%" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"/>
+</filter>
+<filter id="logoGlow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="2.2" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g clip-path="url(#card)">
+<rect width="985" height="580" fill="#16130F"/>
+<ellipse cx="180" cy="40" rx="430" ry="250" fill="url(#glowTL)">
+<animate attributeName="opacity" values="0.6;1;0.6" dur="8s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="880" cy="560" rx="300" ry="210" fill="url(#glowBR)">
+<animate attributeName="opacity" values="0.5;0.95;0.5" dur="11s" repeatCount="indefinite"/>
+</ellipse>
+<rect width="985" height="580" filter="url(#grain)" opacity="0.035"/>
+</g>
+<rect x="0.5" y="0.5" width="984" height="579" fill="none" stroke="#EDE9E0" stroke-opacity="0.09" rx="12"/>
+<g class="logoin">
+<path d="M8 42 V8 H42" fill="none" stroke="#C2543F" stroke-width="1.2" stroke-linecap="square"/>
+<path d="M943 8 H977 V42" fill="none" stroke="#C2543F" stroke-width="1.2" stroke-linecap="square"/>
+<path d="M8 538 V572 H42" fill="none" stroke="#C2543F" stroke-width="1.2" stroke-linecap="square"/>
+<path d="M943 572 H977 V538" fill="none" stroke="#C2543F" stroke-width="1.2" stroke-linecap="square"/>
+</g>
+<line x1="397" y1="22" x2="397" y2="558" stroke="#EDE9E0" stroke-opacity="0.10" stroke-width="1"/>
+<path d="M393 22 H401 M393 558 H401" fill="none" stroke="#C2543F" stroke-width="1.2" stroke-linecap="square"/>
+
+<!-- LEFT · logo + identity -->
+<g class="logoin">
+<g filter="url(#logoGlow)" opacity="0.9">
+<animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
+<text x="26" y="120" class="key ascii" xml:space="preserve">
+<tspan x="26" y="120.0"> ██████╗ ██╗  ██╗███████╗██╗   ██╗</tspan>
+<tspan x="26" y="133.0">██╔═══██╗██║  ██║╚══███╔╝╚██╗ ██╔╝</tspan>
+<tspan x="26" y="146.0">██║   ██║███████║  ███╔╝  ╚████╔╝ </tspan>
+<tspan x="26" y="159.0">██║▄▄ ██║██╔══██║ ███╔╝    ╚██╔╝  </tspan>
+<tspan x="26" y="172.0">╚██████╔╝██║  ██║███████╗   ██║   </tspan>
+<tspan x="26" y="185.0"> ╚══▀▀═╝ ╚═╝  ╚═╝╚══════╝   ╚═╝   </tspan>
+</text>
+</g>
+<text x="200" y="248" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
+<text x="200" y="274" text-anchor="middle" class="key" font-size="15" font-weight="bold">34zY</text>
+<text x="200" y="312" text-anchor="middle" class="value small">Penetration Tester</text>
+<text x="200" y="332" text-anchor="middle" class="cc small">Offensive Security Researcher</text>
+<text x="200" y="372" text-anchor="middle" class="key small" font-weight="bold">OSCP · CRTP</text>
+<text x="200" y="400" text-anchor="middle" class="cc small">Web · AD · Binary · AI/LLM</text>
+<text x="200" y="428" text-anchor="middle" class="cc small">FR / EN / PT</text>
+<text x="200" y="456" text-anchor="middle" class="cc small">Europe · 127.0.0.1</text>
+</g>
+
+<!-- RIGHT · dossier -->
+<text x="424" y="36" xml:space="preserve" class="seg s1">
+<tspan x="424" y="36" class="key">$ whoami</tspan><tspan class="cc"> → </tspan><tspan class="value">Hamza Terir (34zY)</tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s2">
+<tspan x="424" y="76" class="cc">"I break things so attackers</tspan>
+<tspan x="424" y="98" class="cc"> can't."</tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s3">
+<tspan x="424" y="138" class="key">- Certifications</tspan><tspan class="cc"> —————————————————————————————————</tspan>
+<tspan x="424" y="162"><tspan class="key">OSCP</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Offensive Security, 2024</tspan></tspan>
+<tspan x="424" y="184"><tspan class="key">CRTP</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Altered Security, 2025</tspan></tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s4">
+<tspan x="424" y="224" class="key">- Arsenal</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
+<tspan x="424" y="248"><tspan class="key">Langs</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Python, C, PowerShell, ASM</tspan></tspan>
+<tspan x="424" y="270"><tspan class="key">Fields</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Web/API · AD · Binary · AI</tspan></tspan>
+<tspan x="424" y="292"><tspan class="key">Lab</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">local-LLM fleet, red team</tspan></tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s5">
+<tspan x="424" y="332" class="key">- Featured</tspan><tspan class="cc"> ———————————————————————————————————</tspan>
+<tspan x="424" y="356"><tspan class="value">MSHTML RCE (65★) · GitHarvest3r · Ping-0f-Death</tspan></tspan>
+<tspan x="424" y="378"><tspan class="value">CVE-2026-86950 study · 4 zero-days disclosed</tspan></tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s6">
+<tspan x="424" y="418" class="key">- Contact</tspan><tspan class="cc"> ————————————————————————————————————</tspan>
+<tspan x="424" y="442"><tspan class="key">Email</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">ht8440@proton.me</tspan></tspan>
+<tspan x="424" y="464"><tspan class="key">Web</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">34zy.red</tspan></tspan>
+<tspan x="424" y="486"><tspan class="key">Telegram</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">@thefrenchtec</tspan></tspan>
+</text>
+<text x="424" xml:space="preserve" class="seg s7">
+<tspan x="424" y="506" class="key">- Stats</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
+<tspan x="424" y="530"><tspan class="key">Repos</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">57</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">113</tspan> | <tspan class="key">Forks</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">34</tspan></tspan>
+<tspan x="424" y="552"><tspan class="key">Followers</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">28</tspan> | <tspan class="key">Findings</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">79 (2026)</tspan></tspan>
+</text>
+<text x="424" y="574" xml:space="preserve" class="seg s8"><tspan class="key">$</tspan><tspan class="value cursor"> ▊</tspan></text>
+</svg>
