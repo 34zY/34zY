@@ -65,25 +65,20 @@ text, tspan {white-space: pre;}
 <g class="logoin">
 <g filter="url(#logoGlow)" opacity="0.9">
 <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
-<text x="84" y="66" class="key" font-size="11" xml:space="preserve">
-<tspan x="84" y="66.0">          ▄▄▄▄▄█████▄▄▄▄▄</tspan>
-<tspan x="84" y="78.0">        ▄████▒▒█████▒▒████▄</tspan>
-<tspan x="84" y="90.0">       ▄███████████████████▄</tspan>
-<tspan x="84" y="102.0">       ████░░░░█████░░░░████</tspan>
-<tspan x="84" y="114.0">       ████░░░░█████░░░░████</tspan>
-<tspan x="84" y="126.0">      ▀████░░░███████░░░████▀</tspan>
-<tspan x="84" y="138.0">       ▀███████████████████▀</tspan>
-<tspan x="84" y="150.0">       ▀████████▓█▓████████▀</tspan>
-<tspan x="84" y="162.0">       ▀▀████▀███▀███▀████▀▀</tspan>
-<tspan x="84" y="174.0">       ▀▀▀███████████████▀▀▀</tspan>
-<tspan x="84" y="186.0">        ▄▄▄▄▄         ▄▄▄▄▄</tspan>
-<tspan x="84" y="198.0">         ▀█████▄   ▄█████▀</tspan>
-<tspan x="84" y="210.0">          ▀█████▄ ▄█████▀</tspan>
-<tspan x="84" y="222.0">             ▀███████▀</tspan>
-<tspan x="84" y="234.0">             ▄███████▄</tspan>
-<tspan x="84" y="246.0">          ▄█████▄ ▄█████▄</tspan>
-<tspan x="84" y="258.0">         ▄█████▀   ▀█████▄</tspan>
-<tspan x="84" y="270.0">        ▀▀▀▀▀         ▀▀▀▀▀</tspan>
+<text x="74" y="84" class="key" font-size="12" xml:space="preserve">
+<tspan x="74" y="84.0">          ▄▄▄▄▄█████▄▄▄▄▄</tspan>
+<tspan x="74" y="98.0">        ▄███▒▒▒█████▒▒▒███▄</tspan>
+<tspan x="74" y="112.0">       ▄███████████████████▄</tspan>
+<tspan x="74" y="126.0">      ▄███▓▓▓▓▓█████▓▓▓▓▓███▄</tspan>
+<tspan x="74" y="140.0">      ▄███▓░░░▓█████▓░░░▓███▄</tspan>
+<tspan x="74" y="154.0">      ▀███▓░░░▓█████▓░░░▓███▀</tspan>
+<tspan x="74" y="168.0">      ▀█████▓░▓█████▓░▓█████▀</tspan>
+<tspan x="74" y="182.0">       ▀███████████████████▀</tspan>
+<tspan x="74" y="196.0">     ▀██████████▓█▓██████████▀</tspan>
+<tspan x="74" y="210.0">     ▀▀█████████▓▓▓█████████▀▀</tspan>
+<tspan x="74" y="224.0">      ▀▀███▀███▀███▀███▀███▀▀</tspan>
+<tspan x="74" y="238.0">      ▀▀▀█████████████████▀▀▀</tspan>
+<tspan x="74" y="252.0">        ▀▀▀▀███████████▀▀▀▀</tspan>
 </text>
 </g>
 <text x="200" y="298" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
