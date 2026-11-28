@@ -32,6 +32,18 @@ Public proof-of-concept code I ported or improved. The vulnerabilities belong to
 | [CVE-2017-6074-DOS](https://github.com/34zY/CVE-2017-6074-DOS) | Linux DCCP use-after-free, DoS demonstration |
 | [CVE-2021-40444 PoC](https://github.com/34zY/Microsoft-Office-Word-MSHTML-Remote-Code-Execution-Exploit) | MSHTML remote code execution via Word (CVE-2021-40444) |
 
+## Selected engagements
+
+Anonymized summaries of vulnerabilities found during client engagements. Client names, targets and exploit code are withheld.
+
+| Sector | Target type | Finding | CVSS | Status |
+|---|---|---|---|---|
+| SaaS | Web platform | Reflected XSS to open redirect | 8.7 | Reported, no vendor response |
+| B2B | Document platform | Stored XSS to session theft, plus CSRF | 9.3 | Reported, no vendor response |
+| Public sector | Web portal | Path traversal and file inclusion, leading to data exposure | 9.8 | Reported, no vendor response |
+| Web | Web application | HTTP TRACE (XST) with reflected XSS | 8.7 | Reported, no vendor response |
+| Industrial | Embedded device | Secure boot bypass to root command execution | 8.4 | Reported, status to confirm |
+
 ## Writeups and portfolio
 
 Full writeups and the portfolio are at [34zy.red](https://34zy.red).
