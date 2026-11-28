@@ -65,59 +65,64 @@ text, tspan {white-space: pre;}
 <g class="logoin">
 <g filter="url(#logoGlow)" opacity="0.9">
 <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
-<text x="26" y="120" class="key ascii" xml:space="preserve">
-<tspan x="26" y="120.0"> ██████╗ ██╗  ██╗███████╗██╗   ██╗</tspan>
-<tspan x="26" y="133.0">██╔═══██╗██║  ██║╚══███╔╝╚██╗ ██╔╝</tspan>
-<tspan x="26" y="146.0">██║   ██║███████║  ███╔╝  ╚████╔╝ </tspan>
-<tspan x="26" y="159.0">██║▄▄ ██║██╔══██║ ███╔╝    ╚██╔╝  </tspan>
-<tspan x="26" y="172.0">╚██████╔╝██║  ██║███████╗   ██║   </tspan>
-<tspan x="26" y="185.0"> ╚══▀▀═╝ ╚═╝  ╚═╝╚══════╝   ╚═╝   </tspan>
+<text x="124" y="108" class="key" font-size="13" xml:space="preserve">
+<tspan x="124" y="108.0">      .-"""""-.</tspan>
+<tspan x="124" y="124.0">    .'  .---.  '.</tspan>
+<tspan x="124" y="140.0">   /  .'     '.  \</tspan>
+<tspan x="124" y="156.0">  |  / ()   () \  |</tspan>
+<tspan x="124" y="172.0">  | |     ^     | |</tspan>
+<tspan x="124" y="188.0">  |  \   '-'   /  |</tspan>
+<tspan x="124" y="204.0">   \  '._____.'  /</tspan>
+<tspan x="124" y="220.0">    '.   |||   .'</tspan>
+<tspan x="124" y="236.0">     '-..|||..-'</tspan>
 </text>
 </g>
-<text x="200" y="248" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
-<text x="200" y="274" text-anchor="middle" class="key" font-size="15" font-weight="bold">34zY</text>
-<text x="200" y="312" text-anchor="middle" class="value small">Penetration Tester</text>
-<text x="200" y="332" text-anchor="middle" class="cc small">Offensive Security Researcher</text>
-<text x="200" y="372" text-anchor="middle" class="key small" font-weight="bold">OSCP · CRTP</text>
-<text x="200" y="400" text-anchor="middle" class="cc small">Web · AD · Binary · AI/LLM</text>
-<text x="200" y="428" text-anchor="middle" class="cc small">FR / EN / PT</text>
-<text x="200" y="456" text-anchor="middle" class="cc small">Europe · 127.0.0.1</text>
+<text x="200" y="282" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
+<text x="200" y="306" text-anchor="middle" class="key" font-size="15" font-weight="bold">34zY</text>
+<text x="200" y="340" text-anchor="middle" class="value small">Penetration Tester</text>
+<text x="200" y="360" text-anchor="middle" class="cc small">Offensive Security Researcher</text>
+<text x="200" y="396" text-anchor="middle" class="key small" font-weight="bold">OSCP · CRTP</text>
+<text x="200" y="424" text-anchor="middle" class="cc small">Web · AD · Binary · AI/LLM</text>
+<text x="200" y="452" text-anchor="middle" class="cc small">FR / EN / PT</text>
+<text x="200" y="480" text-anchor="middle" class="cc small">Europe · 127.0.0.1</text>
 </g>
 
 <!-- RIGHT · dossier -->
-<text x="424" y="36" xml:space="preserve" class="seg s1">
-<tspan x="424" y="36" class="key">$ whoami</tspan><tspan class="cc"> → </tspan><tspan class="value">Hamza Terir (34zY)</tspan>
+<text x="424" y="34" xml:space="preserve" class="seg s1">
+<tspan x="424" y="34" class="key">$ whoami</tspan><tspan class="cc"> → </tspan><tspan class="value">Hamza Terir (34zY)</tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s2">
-<tspan x="424" y="76" class="cc">"I break things so attackers</tspan>
-<tspan x="424" y="98" class="cc"> can't."</tspan>
+<tspan x="424" y="68" class="cc">"I break things so attackers</tspan>
+<tspan x="424" y="88" class="cc"> can't."</tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s3">
-<tspan x="424" y="138" class="key">- Certifications</tspan><tspan class="cc"> —————————————————————————————————</tspan>
-<tspan x="424" y="162"><tspan class="key">OSCP</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Offensive Security, 2024</tspan></tspan>
-<tspan x="424" y="184"><tspan class="key">CRTP</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Altered Security, 2025</tspan></tspan>
+<tspan x="424" y="122" class="key">- Certifications</tspan><tspan class="cc"> ————————————————————————</tspan>
+<tspan x="424" y="142"><tspan class="key">OSCP</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Offensive Security, 2024</tspan></tspan>
+<tspan x="424" y="162"><tspan class="key">CRTP</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Altered Security, 2025</tspan></tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s4">
-<tspan x="424" y="224" class="key">- Arsenal</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
-<tspan x="424" y="248"><tspan class="key">Langs</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Python, C, PowerShell, ASM</tspan></tspan>
-<tspan x="424" y="270"><tspan class="key">Fields</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Web/API · AD · Binary · AI</tspan></tspan>
-<tspan x="424" y="292"><tspan class="key">Lab</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">local-LLM fleet, red team</tspan></tspan>
+<tspan x="424" y="196" class="key">- Arsenal</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
+<tspan x="424" y="216"><tspan class="key">Langs</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Python, C, PowerShell, ASM</tspan></tspan>
+<tspan x="424" y="236"><tspan class="key">Fields</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Web/API · AD · Binary · AI</tspan></tspan>
+<tspan x="424" y="256"><tspan class="key">Lab</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">local-LLM fleet, red team</tspan></tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s5">
-<tspan x="424" y="332" class="key">- Featured</tspan><tspan class="cc"> ———————————————————————————————————</tspan>
-<tspan x="424" y="356"><tspan class="value">MSHTML RCE (65★) · GitHarvest3r · Ping-0f-Death</tspan></tspan>
-<tspan x="424" y="378"><tspan class="value">CVE-2026-86950 study · 4 zero-days disclosed</tspan></tspan>
+<tspan x="424" y="290" class="key">- Findings</tspan><tspan class="cc"> ———————————————————————————————</tspan>
+<tspan x="424" y="310"><tspan class="key">2022 · GRR</tspan><tspan class="cc"> ............ </tspan><tspan class="value">XST + CSRF · High 8.7</tspan></tspan>
+<tspan x="424" y="330"><tspan class="key">2022 · SedithRH</tspan><tspan class="cc"> ....... </tspan><tspan class="value">CSRF + XSS · High 8.7</tspan></tspan>
+<tspan x="424" y="350"><tspan class="key">2023 · PhylumEDI</tspan><tspan class="cc"> ...... </tspan><tspan class="value">Stored XSS · Crit 9.3</tspan></tspan>
+<tspan x="424" y="370"><tspan class="key">2024 · Dorksearch</tspan><tspan class="cc"> ..... </tspan><tspan class="value">Refl XSS · High 8.7</tspan></tspan>
+<tspan x="424" y="390"><tspan class="key">2024 · Pytheas</tspan><tspan class="cc"> ........ </tspan><tspan class="value">LFI/RFI/DoS · Crit 9.8</tspan></tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s6">
-<tspan x="424" y="418" class="key">- Contact</tspan><tspan class="cc"> ————————————————————————————————————</tspan>
-<tspan x="424" y="442"><tspan class="key">Email</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">ht8440@proton.me</tspan></tspan>
+<tspan x="424" y="424" class="key">- Contact</tspan><tspan class="cc"> ————————————————————————————————————</tspan>
+<tspan x="424" y="444"><tspan class="key">Email</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">ht8440@proton.me</tspan></tspan>
 <tspan x="424" y="464"><tspan class="key">Web</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">34zy.red</tspan></tspan>
-<tspan x="424" y="486"><tspan class="key">Telegram</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">@thefrenchtec</tspan></tspan>
+<tspan x="424" y="484"><tspan class="key">Telegram</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">@thefrenchtec</tspan></tspan>
 </text>
 <text x="424" xml:space="preserve" class="seg s7">
-<tspan x="424" y="506" class="key">- Stats</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
-<tspan x="424" y="530"><tspan class="key">Repos</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">57</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">113</tspan> | <tspan class="key">Forks</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">34</tspan></tspan>
-<tspan x="424" y="552"><tspan class="key">Followers</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">28</tspan> | <tspan class="key">Findings</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">79 (2026)</tspan></tspan>
+<tspan x="424" y="518" class="key">- Stats</tspan><tspan class="cc"> —————————————————————————————————————</tspan>
+<tspan x="424" y="538"><tspan class="key">Repos</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">57</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">113</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">28</tspan> | <tspan class="key">Findings</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">79 · 2026</tspan></tspan>
 </text>
-<text x="424" y="574" xml:space="preserve" class="seg s8"><tspan class="key">$</tspan><tspan class="value cursor"> ▊</tspan></text>
+<text x="424" y="562" xml:space="preserve" class="seg s8"><tspan class="key">$</tspan><tspan class="value cursor"> ▊</tspan></text>
 </svg>
