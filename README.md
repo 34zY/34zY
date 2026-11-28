@@ -38,11 +38,11 @@ Anonymized summaries of vulnerabilities found during client engagements. Client 
 
 | Sector | Target type | Finding | CVSS | Status |
 |---|---|---|---|---|
-| SaaS | Web platform | Reflected XSS to open redirect | 8.7 | Reported, no vendor response |
-| B2B | Document platform | Stored XSS to session theft, plus CSRF | 9.3 | Reported, no vendor response |
-| Public sector | Web portal | Path traversal and file inclusion, leading to data exposure | 9.8 | Reported, no vendor response |
+| Web | Web application | Reflected XSS to open redirect | 8.7 | Reported, no vendor response |
+| Web | Web application | Stored XSS to session theft, plus CSRF | 9.3 | Reported, no vendor response |
+| Web | Web application | Path traversal and file inclusion, leading to data exposure | 9.8 | Reported, no vendor response |
 | Web | Web application | HTTP TRACE (XST) with reflected XSS | 8.7 | Reported, no vendor response |
-| Industrial | Embedded device | Secure boot bypass to root command execution | 8.4 | Reported, status to confirm |
+| Embedded | Embedded device | Secure boot bypass to root command execution | 8.4 | Reported, status to confirm |
 
 ## Writeups and portfolio
 
