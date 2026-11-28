@@ -20,9 +20,9 @@ Offensive security engineer. Penetration testing across web and AppSec, Active D
 | [Windows-Local-Privilege-Escalation-CheatSheet](https://github.com/34zY/Windows-Local-Privilege-Escalation-CheatSheet) | Windows privilege escalation methodology |
 | [Kairos](https://huggingface.co/34zY/Kairos) | Apache-2.0 0.3B decision model for semantic routing |
 
-## Exploit research on public CVEs
+## Ported and improved public PoCs
 
-These are exploits and analyses of vulnerabilities that were already published by their vendors or other researchers.
+Public proof-of-concept code I ported or improved. The vulnerabilities belong to their original authors and vendors.
 
 | Project | Subject |
 |---|---|
