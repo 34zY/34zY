@@ -66,29 +66,31 @@ text, tspan {white-space: pre;}
 <g filter="url(#logoGlow)" opacity="0.9">
 <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
 <text x="74" y="84" class="key" font-size="12" xml:space="preserve">
-<tspan x="74" y="84.0">          ▄▄▄▄▄█████▄▄▄▄▄</tspan>
-<tspan x="74" y="98.0">        ▄███▒▒▒█████▒▒▒███▄</tspan>
-<tspan x="74" y="112.0">       ▄███████████████████▄</tspan>
-<tspan x="74" y="126.0">      ▄███▓▓▓▓▓█████▓▓▓▓▓███▄</tspan>
-<tspan x="74" y="140.0">      ▄███▓░░░▓█████▓░░░▓███▄</tspan>
-<tspan x="74" y="154.0">      ▀███▓░░░▓█████▓░░░▓███▀</tspan>
-<tspan x="74" y="168.0">      ▀█████▓░▓█████▓░▓█████▀</tspan>
-<tspan x="74" y="182.0">       ▀███████████████████▀</tspan>
-<tspan x="74" y="196.0">     ▀██████████▓█▓██████████▀</tspan>
-<tspan x="74" y="210.0">     ▀▀█████████▓▓▓█████████▀▀</tspan>
-<tspan x="74" y="224.0">      ▀▀███▀███▀███▀███▀███▀▀</tspan>
-<tspan x="74" y="238.0">      ▀▀▀█████████████████▀▀▀</tspan>
-<tspan x="74" y="252.0">        ▀▀▀▀███████████▀▀▀▀</tspan>
+<tspan x="74" y="84.0">           ▄▄▄▄▄▄▄▄▄▄▄▄▄</tspan>
+<tspan x="74" y="98.0">         ▄███████████████▄</tspan>
+<tspan x="74" y="112.0">        ▄█████████████████▄</tspan>
+<tspan x="74" y="126.0">       ▄███████████████████▄</tspan>
+<tspan x="74" y="140.0">       █████████████████████</tspan>
+<tspan x="74" y="154.0">     █████░░░░░█████░░░░░█████</tspan>
+<tspan x="74" y="168.0">     █████░░░░░█████░░░░░█████</tspan>
+<tspan x="74" y="182.0">     █████░░░░░█████░░░░░█████</tspan>
+<tspan x="74" y="196.0">     ▀████░░░░███████░░░░████▀</tspan>
+<tspan x="74" y="210.0">     ▀███████████████████████▀</tspan>
+<tspan x="74" y="224.0">     ▀██████████▄█▄██████████▀</tspan>
+<tspan x="74" y="238.0">     ▀▀█████████▄▓▄█████████▀▀</tspan>
+<tspan x="74" y="252.0">      ▀▀██▀██▀██▀█▀██▀██▀██▀▀</tspan>
+<tspan x="74" y="266.0">      ▀▀▀█████████████████▀▀▀</tspan>
+<tspan x="74" y="280.0">       ▀▀▀▀▀███████████▀▀▀▀▀</tspan>
 </text>
 </g>
-<text x="200" y="298" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
-<text x="200" y="322" text-anchor="middle" class="key" font-size="15" font-weight="bold">34zY</text>
-<text x="200" y="356" text-anchor="middle" class="value small">Penetration Tester</text>
-<text x="200" y="376" text-anchor="middle" class="cc small">Offensive Security Researcher</text>
-<text x="200" y="410" text-anchor="middle" class="key small" font-weight="bold">OSCP · CRTP</text>
-<text x="200" y="438" text-anchor="middle" class="cc small">Web · AD · Binary · AI/LLM</text>
-<text x="200" y="466" text-anchor="middle" class="cc small">FR / EN / PT</text>
-<text x="200" y="494" text-anchor="middle" class="cc small">Europe · 127.0.0.1</text>
+<text x="200" y="314" text-anchor="middle" class="head" font-size="26" font-weight="bold">Hamza Terir</text>
+<text x="200" y="338" text-anchor="middle" class="key" font-size="15" font-weight="bold">34zY</text>
+<text x="200" y="370" text-anchor="middle" class="value small">Penetration Tester</text>
+<text x="200" y="390" text-anchor="middle" class="cc small">Offensive Security Researcher</text>
+<text x="200" y="424" text-anchor="middle" class="key small" font-weight="bold">OSCP · CRTP</text>
+<text x="200" y="452" text-anchor="middle" class="cc small">Web · AD · Binary · AI/LLM</text>
+<text x="200" y="480" text-anchor="middle" class="cc small">FR / EN / PT</text>
+<text x="200" y="508" text-anchor="middle" class="cc small">Europe · 127.0.0.1</text>
 </g>
 
 <!-- RIGHT · dossier -->
