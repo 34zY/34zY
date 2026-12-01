@@ -32,6 +32,15 @@
 
 <g transform="translate(0 -65)">
 <g class="seg s3">
+<text x="405" y="99" class="key" font-weight="bold">// Contact</text>
+<path d="M730 94H955" stroke="#30363D"/>
+<text x="405" y="122" class="cc">Email</text>
+<text x="615" y="122" class="value" font-size="14">ht@34zy.red</text>
+<text x="405" y="143" class="cc">Web</text>
+<text x="615" y="143" class="value" font-size="14">34zy.red</text>
+</g>
+<g transform="translate(0 76)">
+<g class="seg s4">
 <text x="405" y="99" class="key" font-weight="bold">// Certifications</text>
 <path d="M730 94H955" stroke="#30363D"/>
 <a class="project-link" xlink:href="https://www.credential.net/1e065a11-f91e-4b7f-8707-9d1e71c3a788" target="_blank"><rect class="project-card" x="405" y="110" width="260" height="52" rx="5" fill="#161B22" stroke="#30363D"/>
@@ -93,13 +102,6 @@
 <text x="405" y="645" class="cc">2023 · GRR</text>
 <text x="615" y="645" class="value" font-size="14">Reflected XSS / redirect · <tspan class="sev-high" fill="#FFAA45" font-weight="bold">High</tspan></text>
 </g>
-<g class="seg s6">
-<text x="405" y="681" class="key" font-weight="bold">// Contact</text>
-<path d="M730 676H955" stroke="#30363D"/>
-<text x="405" y="704" class="cc">Email</text>
-<text x="615" y="704" class="value" font-size="14">ht8440@proton.me</text>
-<text x="405" y="725" class="cc">Web</text>
-<text x="615" y="725" class="value" font-size="14">34zy.red</text>
 </g>
 <g class="seg s7">
 <text x="405" y="760" class="key" font-weight="bold">// Stats</text>
