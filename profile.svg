@@ -78,7 +78,7 @@
 <text x="405" y="393" class="cc" font-size="17">2026 · HR / API</text>
 <text x="615" y="393" class="value" font-size="17">Cross-domain IDOR · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="414" class="cc" font-size="17" textLength="200" lengthAdjust="spacingAndGlyphs">2026 · Android APK Reverse</text>
-<text x="615" y="414" class="value" font-size="17">Firebase compromise / ATO · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
+<text x="615" y="414" class="value" font-size="17">Firebase compromise to ATO · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="435" class="cc" font-size="17">2026 · Embedded</text>
 <text x="615" y="435" class="value" font-size="17">Unsigned EVSE firmware · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="456" class="cc" font-size="17">2026 · Embedded</text>
@@ -94,13 +94,13 @@
 <text x="405" y="561" class="cc" font-size="17">2025 · Private / Web App</text>
 <text x="615" y="561" class="value" font-size="17">Unauth. RCE &gt; PostgreSQL · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="582" class="cc" font-size="17">2024 · Dorksearch</text>
-<text x="615" y="582" class="value" font-size="17">Reflected XSS / redirect · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
+<text x="615" y="582" class="value" font-size="17">Reflected XSS to ATO · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="603" class="cc" font-size="17">2024 · EDI</text>
 <text x="615" y="603" class="value" font-size="17">Stored XSS · <tspan class="sev-high" fill="#FFAA45" font-weight="bold">High</tspan></text>
 <text x="405" y="624" class="cc" font-size="17">2024 · Document app</text>
 <text x="615" y="624" class="value" font-size="17">LFI/RFI/SSRF/DoS chain · <tspan class="sev-critical" fill="#FF4055" font-weight="bold">Critical</tspan></text>
 <text x="405" y="645" class="cc" font-size="17">2023 · GRR</text>
-<text x="615" y="645" class="value" font-size="17">Reflected XSS / redirect · <tspan class="sev-high" fill="#FFAA45" font-weight="bold">High</tspan></text>
+<text x="615" y="645" class="value" font-size="17">Reflected XSS to ATO · <tspan class="sev-high" fill="#FFAA45" font-weight="bold">High</tspan></text>
 </g>
 </g>
 <g class="seg s7">
